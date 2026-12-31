@@ -1,0 +1,20 @@
+{
+  "name": "ساحة التحدي | لعبة الحكم واللاعبين",
+  "short_name": "ساحة التحدي",
+  "description": "لعبة مسابقات تفاعلية مع الأصدقاء — 720 سؤال، جرس بصوت عالٍ، لعب أونلاين وبدون إنترنت",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070b18",
+  "theme_color": "#070b18",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
